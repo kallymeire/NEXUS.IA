@@ -1,3 +1,6 @@
+from phoenix.otel import register
+tracer_provider = register(project_name="nexus-ia", auto_instrument=True)
+
 import json, pathlib
 from fastapi import FastAPI
 app = FastAPI(title="NEXUS-AI API")

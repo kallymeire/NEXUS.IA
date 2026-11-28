@@ -149,9 +149,9 @@ NEXUS.IA/
 - [x] CI com geração de métricas e testes
 - [x] Card de avaliação real do AgentFlow (13 casos, agente + palavras-chave + juiz por significado)
 - [x] Trocar os dados simulados por execuções reais (MLflow / W&B)
-- [ ] Traces reais de agentes via LangSmith / Phoenix
+- [x] Traces reais de agentes via LangSmith / Phoenix
 - [x] Benchmark de Vector DBs medido, não modelado
-- [ ] Relatórios técnicos por módulo (`research/reports/`)
+- [x] Relatórios técnicos por módulo (`research/reports/`)
 - [x] Comentário automático no Pull Request com as métricas
 
 ## ⚠️ Limitações

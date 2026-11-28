@@ -2,3 +2,6 @@ fastapi
 uvicorn
 pytest
 mlflow
+arize-phoenix
+openinference-instrumentation-openai
+openinference-instrumentation-langchain
